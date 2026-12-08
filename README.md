@@ -38,7 +38,7 @@
 - **동현촙™:** [구조 헬기 실험실](https://raspberry-kim.github.io/donghyun-lab22/) · 헬기 수·시작 스테이지·종이 색·정원을 코드로 정하고 연필로 그린 헬기로 사람들을 기지로 데려오는 1인용 가로 화면 게임
 - **동현잠™:** [연필 잠수함 실험실](https://raspberry-kim.github.io/donghyun-lab23/) · 잠수함 수·시작 스테이지·종이 색·폭탄 수를 코드로 정하고 연필로 그린 잠수함으로 바다 괴물과 겨루는 1인용 가로 화면 게임
 - **동현디™:** [혈당 교육 실험실](https://raspberry-kim.github.io/donghyun-lab24/) · 시작 스테이지·종이 색을 코드로 정하고 연필로 그린 몸속에서 인슐린과 주스로 혈당을 돌보는 1인용 세로 화면 교육 게임
-- **동현맅™:** [연필 전쟁 실험실](https://raspberry-kim.github.io/donghyun-lab25/) · 적 규모·시드·종이 색을 코드로 정하고 연필로 그린 옛 전장 다섯 곳에서 오늘의 무기 하나로 침략군을 물리치는 1인용 가로 화면 게임
+- **동현맅™:** [연필 전쟁 실험실](https://raspberry-kim.github.io/donghyun-lab25/) · 적 규모·시드·종이 색을 코드로 정하고 연필로 그린 패배했던 역사적 전장 다섯 곳에 홀로 현대 무기를 갖고 참전하는 1인용 가로 화면 게임
 
 스물여섯 사이트 상단의 **동현의 작은 실험들** 메뉴로 서로 이동할 수 있다. 각 실험실의 출전·설정은 동현랭 코드로만 정한다.
 
@@ -223,4 +223,4 @@
 
 ## 시리즈 연결
 
-[동현랭](https://raspberry-kim.github.io/donghyun-lang/)과 스물다섯 실험실을 상단 메뉴로 오간다. [동현레](https://raspberry-kim.github.io/donghyun-lab19/)는 기지를 짓고 부대를 모아 컴퓨터와 1:1로 겨루는 실시간 전략 게임이고, [동현페](https://raspberry-kim.github.io/donghyun-lab20/)는 아몰랑이 궁전 열네 층을 지나는 모험 게임이고, [동현스](https://raspberry-kim.github.io/donghyun-lab21/)는 연필로 그린 비행기를 조종하는 세로 슈팅 게임이고, [동현촙](https://raspberry-kim.github.io/donghyun-lab22/)은 연필로 그린 헬기로 사람들을 기지로 데려오는 가로 화면 게임이고, [동현잠](https://raspberry-kim.github.io/donghyun-lab23/)은 연필로 그린 잠수함으로 바다 괴물과 겨루는 가로 화면 게임이고, [동현디](https://raspberry-kim.github.io/donghyun-lab24/)는 연필로 그린 몸속에서 인슐린과 주스로 혈당을 돌보는 세로 화면 게임이고, [동현맅](https://raspberry-kim.github.io/donghyun-lab25/)은 연필로 그린 옛 전장에서 오늘의 무기 하나로 침략군을 물리치는 가로 화면 게임이다. 데스크톱 메뉴는 13열×2줄, 모바일은 두 열이다.
+[동현랭](https://raspberry-kim.github.io/donghyun-lang/)과 스물다섯 실험실을 상단 메뉴로 오간다. [동현레](https://raspberry-kim.github.io/donghyun-lab19/)는 기지를 짓고 부대를 모아 컴퓨터와 1:1로 겨루는 실시간 전략 게임이고, [동현페](https://raspberry-kim.github.io/donghyun-lab20/)는 아몰랑이 궁전 열네 층을 지나는 모험 게임이고, [동현스](https://raspberry-kim.github.io/donghyun-lab21/)는 연필로 그린 비행기를 조종하는 세로 슈팅 게임이고, [동현촙](https://raspberry-kim.github.io/donghyun-lab22/)은 연필로 그린 헬기로 사람들을 기지로 데려오는 가로 화면 게임이고, [동현잠](https://raspberry-kim.github.io/donghyun-lab23/)은 연필로 그린 잠수함으로 바다 괴물과 겨루는 가로 화면 게임이고, [동현디](https://raspberry-kim.github.io/donghyun-lab24/)는 연필로 그린 몸속에서 인슐린과 주스로 혈당을 돌보는 세로 화면 게임이고, [동현맅](https://raspberry-kim.github.io/donghyun-lab25/)은 연필로 그린 패배했던 역사적 전장에 홀로 현대 무기를 갖고 참전하는 가로 화면 게임이다. 데스크톱 메뉴는 13열×2줄, 모바일은 두 열이다.
